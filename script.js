@@ -66,7 +66,7 @@
     const specialty = document.getElementById("specialty-select").value;
     const plan = document.getElementById("plan-select").value;
 
-    const message = `Olá! Meu nome é *${name}* (${phone}).\nGostaria de verificar os horários disponíveis para *${specialty}* (Convênio/Parceiro: *${plan}*) na Clínica Guilherme F. Mota Langlott.`;
+    const message = `Olá! Meu nome é *${name}* (${phone}).\nGostaria de verificar os horários disponíveis para *${specialty}* (Convênio/Parceiro: *${plan}*) com o Dr. Guilherme F. Mota Langlott.`;
     const whatsappUrl = `https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(message)}`;
 
     window.open(whatsappUrl, "_blank", "noopener,noreferrer");
